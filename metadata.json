@@ -1,0 +1,6 @@
+{
+  "name": "Dra. Kryschinna Guimarães · Link na Bio",
+  "description": "Página mobile de link na bio da Dra. Kryschinna Guimarães, especialista em harmonização facial e preenchedores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
