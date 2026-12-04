@@ -2,7 +2,7 @@ import { BioConfig } from '../types/bio';
 
 export const DEFAULT_BIO_CONFIG: BioConfig = {
   doctorName: 'Dra. Kryschinna Guimarães Campos',
-  credentials: 'Cirurgiã Dentista · Especialista em Harmonização Facial',
+  credentials: 'Cirurgiã Dentista - Harmonização facial, preenchedores e botox.',
   specialtyLine: 'Harmonização Facial · Preenchedores',
   bioIntro:
     'Naturalidade, proporção e sofisticação em cada traço. Protocolos individualizados com ácido hialurônico, toxina botulínica e bioestimuladores para realçar a sua beleza com elegância.',

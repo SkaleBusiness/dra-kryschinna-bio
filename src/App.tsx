@@ -24,7 +24,11 @@ export default function App() {
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved) {
-        return { ...DEFAULT_BIO_CONFIG, ...JSON.parse(saved) };
+        const parsed = JSON.parse(saved);
+        if (parsed.credentials === 'Cirurgiã Dentista · Especialista em Harmonização Facial') {
+          parsed.credentials = DEFAULT_BIO_CONFIG.credentials;
+        }
+        return { ...DEFAULT_BIO_CONFIG, ...parsed };
       }
     } catch {
       // fallback to defaults
