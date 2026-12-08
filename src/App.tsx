@@ -5,6 +5,7 @@ import {
   ChevronDown,
   SlidersHorizontal,
   Maximize2,
+  Instagram,
 } from 'lucide-react';
 import { DEFAULT_BIO_CONFIG } from './data/defaultBio';
 import { BioConfig, ResultCategory, ResultItem } from './types/bio';
@@ -326,6 +327,41 @@ export default function App() {
               <SlidersHorizontal className="w-3.5 h-3.5 text-[#9E7B3B]" strokeWidth={1.75} />
               <span>Personalizar fotos e informações</span>
             </button>
+          </div>
+
+          {/* Créditos Skale Marketing */}
+          <div className="pt-2">
+            <div className="bg-white rounded-3xl border border-[#E7E2D8] px-5 py-4 shadow-[0_2px_14px_rgba(22,21,20,0.04)] flex flex-col items-center gap-2.5">
+              <div
+                className="bg-[#161514] rounded-full px-4 py-1.5 inline-flex items-center justify-center"
+                aria-label="Logomarca Skale Marketing"
+              >
+                <div className="w-[126px] h-[36px] overflow-hidden flex items-center justify-center">
+                  <img
+                    src="/assets/aistudio/logomarca_skale_ef9afbc7.png"
+                    alt="Skale Marketing"
+                    referrerPolicy="no-referrer"
+                    className="w-[152px] max-w-none h-auto shrink-0"
+                  />
+                </div>
+              </div>
+
+              <p className="text-[12px] leading-relaxed text-[#4A4742]">
+                Elaboração e gestão de tráfego pago por{' '}
+                <span className="font-semibold text-[#161514]">Skale Marketing</span>
+              </p>
+
+              <a
+                href="https://www.instagram.com/skale.business/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-4 rounded-full bg-[#FAF8F4] border border-[#E7E2D8] text-xs font-medium text-[#161514] hover:border-[#B89352] hover:bg-[#F5F1EA] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-[#B89352]"
+              >
+                <Instagram className="w-3.5 h-3.5 text-[#8F6D32]" strokeWidth={1.75} />
+                <span>@skale.business</span>
+                <ArrowUpRight className="w-3.5 h-3.5 text-[#8F6D32]" strokeWidth={1.75} />
+              </a>
+            </div>
           </div>
         </footer>
       </div>
